@@ -4,5 +4,7 @@ npm-debug.log*
 package-lock.json
 dist/
 *.tar
+coverage/
+.nyc_output/
 
 
